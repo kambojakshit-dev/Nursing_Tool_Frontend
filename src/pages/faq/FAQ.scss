@@ -1,0 +1,67 @@
+.common_accordian {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    .accordion-item{
+        border-radius: 10px;
+        border: 1px solid #E4E7EC;
+    }
+  .accordion-button{
+    background-color: #f9fafb;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1D2939;
+    border-radius: 10px !important;
+    &:focus{
+        box-shadow: unset;
+    }
+    &:not(.collapsed){
+        box-shadow: none;
+    }
+  }
+  .accordion-body{
+    padding-top: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #667085;
+    p{
+        span{
+             background-color: transparent !important;
+        }
+        &:last-child{
+            margin-bottom: 0;
+        }
+    }
+    ol{
+        li {
+            span,strong{
+                background-color: transparent !important;
+            }
+        }
+    }
+    .accodian_action_btn{
+        display: flex;
+        gap: 12px;
+        .btn{
+            padding: 0;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+  }
+}
+@media (max-width: 767px){
+.common_accordian{
+        .accordion-button{
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .accordion-body{
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    }
+}

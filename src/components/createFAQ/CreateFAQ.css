@@ -1,0 +1,155 @@
+.faq-wrapper {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.faq-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.faq-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.arrow {
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid #374151;
+  border-bottom: 2px solid #374151;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+.faq-item.open .arrow {
+  transform: rotate(-135deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 500px;
+}
+
+.faq-answer-text {
+  padding: 0 20px 8px;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.6;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.faq-scroll-container {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* scrollbar */
+.faq-scroll-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.faq-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+}
+
+.faq-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+  padding: 0 20px 16px;
+}
+
+.edit-btn,
+.delete-btn,
+.faq-header-btn {
+  border-radius: 7px;
+  padding: 5px 15px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.edit-btn, .faq-header-btn {
+  background-color: #0392ce;
+  color: white;
+}
+.delete-btn {
+  background-color: #6d6d6d;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #0b5f83;
+}
+
+.delete-btn:hover {
+  background-color: #acacac;
+}
+
+
+.faq-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.faq-header h3 {
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .faq-header {
+    flex-wrap: wrap;
+  }
+
+  .faq-header h3 {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .faq-header button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .faq-scroll-container {
+    max-height: none;
+    overflow-y: visible;
+    padding-right: 0;
+  }
+
+  /* Hide scrollbar completely on mobile */
+  .faq-scroll-container::-webkit-scrollbar {
+    display: none;
+  }
+}

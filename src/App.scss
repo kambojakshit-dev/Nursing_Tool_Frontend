@@ -1,0 +1,7 @@
+@use 'bootstrap/scss/bootstrap' as *;
+@use './assets/css/colorVariable.scss' as *;
+@use './assets/css/main' as *;
+
+.pdfViewePoup .modal-dialog.modal-dialog-centered{
+    min-width: 50% !important;
+}
